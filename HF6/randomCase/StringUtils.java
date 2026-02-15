@@ -1,0 +1,23 @@
+class StringUtils {
+
+    private StringUtils(){
+        
+    }
+    
+    public static String randomCase(String s){
+        StringBuffer sb=new StringBuffer();
+
+        for (char c : s.toCharArray()) {
+            double r=Math.random();
+
+            if(r<0.5){
+                sb.append(Character.toLowerCase(c));
+            }
+            else{
+                sb.append(Character.toUpperCase(c));
+            }
+        }
+
+        return sb.toString();
+    }
+}
